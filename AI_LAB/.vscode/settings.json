@@ -1,0 +1,18 @@
+{
+    "prolog.executablePath": "C:\\Program Files\\swipl\\bin\\swipl.exe",
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 500,
+    "editor.autoIndentOnPaste": true,
+    "alive.lsp.startCommand": [
+        
+        "sbcl",
+        "--eval",
+        "(ql:quickload '(:bordeaux-threads :usocket :cl-json :flexi-streams))",
+        "--eval",
+        "(require :asdf)",
+        "--eval",
+        "(asdf:load-system :alive-lsp)",
+        "--eval",
+        "(alive/server:start)"
+    ]
+}
